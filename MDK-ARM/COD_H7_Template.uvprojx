@@ -1017,6 +1017,11 @@
               <FileType>1</FileType>
               <FilePath>..\Components\Device\Src\mouse_keyboard_command.c</FilePath>
             </File>
+            <File>
+              <FileName>esp_link.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Components\Device\Src\esp_link.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

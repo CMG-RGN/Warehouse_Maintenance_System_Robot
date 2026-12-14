@@ -6,7 +6,7 @@
 
 // 1 = send real values, 0 = send zeros
 #define ESP_SEND_MOTORS  1
-#define ESP_SEND_POWER   0   // INA228
+#define ESP_SEND_POWER   1   // INA228
 #define ESP_SEND_IMU     1
 #define ESP_SEND_CAN     1
 

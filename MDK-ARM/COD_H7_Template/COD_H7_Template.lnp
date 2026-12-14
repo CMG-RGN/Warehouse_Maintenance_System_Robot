@@ -40,6 +40,7 @@
 "cod_h7_template\type_c_can.o"
 "cod_h7_template\buzzer.o"
 "cod_h7_template\mouse_keyboard_command.o"
+"cod_h7_template\esp_link.o"
 "cod_h7_template\kalman_filter.o"
 "cod_h7_template\lpf.o"
 "cod_h7_template\quaternion.o"

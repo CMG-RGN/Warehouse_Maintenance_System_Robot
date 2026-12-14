@@ -26,7 +26,7 @@
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "SEGGER_SYSVIEW_FreeRTOS.h"
-
+#include "esp_link.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -187,6 +187,8 @@ void MX_FREERTOS_Init(void) {
   Start_UI_TaskHandle = osThreadCreate(osThread(Start_UI_Task), NULL);
 
   /* USER CODE BEGIN RTOS_THREADS */
+	osThreadDef(ESP_Link, ESP_Link_Task, osPriorityLow, 0, 512);
+	osThreadCreate(osThread(ESP_Link), NULL);
   /* add threads, ... */
   /* USER CODE END RTOS_THREADS */
 
